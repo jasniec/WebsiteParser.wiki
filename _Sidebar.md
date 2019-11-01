@@ -4,5 +4,8 @@
     * [WebsiteParserModel](https://github.com/jasniec/WebsiteParser/wiki/WebsiteParserModel)
     * [WebsiteParserList](https://github.com/jasniec/WebsiteParser/wiki/WebsiteParserList)
 * [Parser attributes](https://github.com/jasniec/WebsiteParser/wiki/Parser-attributes)
+    * [FormatAttribute](https://github.com/jasniec/WebsiteParser/wiki/FormatAttribute)
+    * [RegexAttribute](https://github.com/jasniec/WebsiteParser/wiki/RegexAttribute)
+    * [RemoveAttribute](https://github.com/jasniec/WebsiteParser/wiki/RemoveAttribute)
 * Other attributes
     * [ListSelectorAttribute](https://github.com/jasniec/WebsiteParser/wiki/ListSelectorAttribute)
