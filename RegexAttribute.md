@@ -1,7 +1,7 @@
 RegexAttribute extracts first group of regex match.
 
 **Constructor attributes:**
-* regex - the regex with group
+* `string` regex - the regex with group
 
 **Takes:** string\
 **Returns:** string
