@@ -10,5 +10,5 @@
     * [RegexAttribute](https://github.com/jasniec/WebsiteParser/wiki/RegexAttribute)
     * [RemoveAttribute](https://github.com/jasniec/WebsiteParser/wiki/RemoveAttribute)
 * Other attributes
-    * [ListSelectorAttribute](https://github.com/jasniec/WebsiteParser/wiki/ListSelectorAttribute)
     * [DebugAttribute](https://github.com/jasniec/WebsiteParser/wiki/DebugAttribute)
+    * [ListSelectorAttribute](https://github.com/jasniec/WebsiteParser/wiki/ListSelectorAttribute)
